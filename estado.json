@@ -1,0 +1,14 @@
+{
+ "v": 1,
+ "t": "2026-12-28T16:25:00Z",
+ "src": {
+  "grandes": {
+   "ok": false,
+   "e": "el link devolvió una página y no el Excel (revisar que el vínculo permita ver a \"cualquier persona con el vínculo\")"
+  },
+  "totems": {
+   "ok": false,
+   "e": "el link devolvió una página y no el Excel (revisar que el vínculo permita ver a \"cualquier persona con el vínculo\")"
+  }
+ }
+}
